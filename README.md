@@ -20,6 +20,10 @@ A Minecraft Bedrock Addon for Crankturtle's Turtle Craft Server.
 - Battle Pass
 - Turtle Bucks Compatibility in Auction House
 - Randomiser Functionality for Daily Rewards
+- Add Noteblock Playlist Feature
+- Fix §k issues
+- Remove /kroxion:daily welcome message and change to /daily
+- View inside of bundles or shulkers in ah
 - Please suggest features using our [Google Form](https://forms.gle/SaydhHUnSYibqnmZ9)
 
 ## Usage Commands
