@@ -19,6 +19,7 @@ A Minecraft Bedrock Addon for Crankturtle's Turtle Craft Server.
 - Auction House Item Texture Revamp
 - Battle Pass
 - Turtle Bucks Compatibility in Auction House
+- Randomiser Functionality for Daily Rewards
 - Please suggest features using our [Google Form](https://forms.gle/SaydhHUnSYibqnmZ9)
 
 ## Usage Commands
