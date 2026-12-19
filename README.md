@@ -25,13 +25,13 @@ A Minecraft Bedrock Addon for Crankturtle's Turtle Craft Server.
 
 ### Daily Rewards
 
-/daily - Opens the Daily Rewards Menu and let's All players claim their reward.
+"/daily" - Opens the Daily Rewards Menu and let's All players claim their reward.
 
-/daily_add <day> Adds the item in main hand as the reward for that day (Keeps NBT, Enchantments ect...) Operator Permissions Required!
+"/daily_add day" Adds the item in main hand as the reward for that day (Keeps NBT, Enchantments ect...) Operator Permissions Required!
 
-/daily_currency <day> <cc> <tickets> Configures how many "cc" and "ticket" are awarded on Day 1-7 (use 0 for one currency, items only) Operator Permissions Required!
+"/daily_currency day cc tickets" Configures how many "cc" and "ticket" are awarded on Day 1-7 (use 0 for one currency, items only) Operator Permissions Required!
 
-/daily_clear <day> Clears all custom items for Day 1-7. Operator Permissions Required!
+"/daily_clear day" Clears all custom items for Day 1-7. Operator Permissions Required!
 
 ## Screenshots
 
