@@ -10,6 +10,7 @@ A Minecraft Bedrock Addon for Crankturtle's Turtle Craft Server.
 - Custom music discs jukebox compatibility.
 - Turtle Sword (Added in V1.1)
 - Auction House (Added in V1.2)
+- Daily Rewards (Added in V1.3)
 
 ## Posible Upcoming Features
 
@@ -18,8 +19,20 @@ A Minecraft Bedrock Addon for Crankturtle's Turtle Craft Server.
 - Auction House Item Texture Revamp
 - Battle Pass
 - Turtle Bucks Compatibility in Auction House
-- Daily Rewards with Streaks
 - Please suggest features using our [Google Form](https://forms.gle/SaydhHUnSYibqnmZ9)
+
+## Usage Commands
+
+### Daily Rewards
+
+/daily - Opens the Daily Rewards Menu and let's All players claim their reward.
+
+/daily_add <day> Adds the item in main hand as the reward for that day (Keeps NBT, Enchantments ect...) Operator Permissions Required!
+
+/daily_currency <day> <cc> <tickets> Configures how many "cc" and "ticket" are awarded on Day 1-7 (use 0 for one currency, items only) Operator Permissions Required!
+
+/daily_clear <day> Clears all custom items for Day 1-7. Operator Permissions Required!
+
 ## Screenshots
 
 ### Custom Music Discs (Added In V1)
