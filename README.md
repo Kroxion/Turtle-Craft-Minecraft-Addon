@@ -9,6 +9,7 @@ A Minecraft Bedrock Addon for Crankturtle's Turtle Craft Server.
 - /playsound compatibility for custom music discs.
 - Custom music discs jukebox compatibility.
 - Turtle Sword (Added in V1.1)
+- Auction House (Added in V1.2)
 
 ## Posible Upcoming Features
 
@@ -57,6 +58,11 @@ A Minecraft Bedrock Addon for Crankturtle's Turtle Craft Server.
 ![Turtle Sword View 5](https://github.com/Kroxion/Turtle-Craft-Minecraft-Addon/blob/main/Showcase%20Screenshots/Turtle%20Sword%20(6).png?raw=true)
 ![Turtle Sword View 6](https://github.com/Kroxion/Turtle-Craft-Minecraft-Addon/blob/main/Showcase%20Screenshots/Turtle%20Sword%20(7).png?raw=true)
 ![Turtle Sword View 7](https://github.com/Kroxion/Turtle-Craft-Minecraft-Addon/blob/main/Showcase%20Screenshots/Turtle%20Sword%20(8).png?raw=true)
+
+### Auction House
+
+##### Auction House Menu
+![Auction House Menu]()
 
 ### Pack Icon 
 
