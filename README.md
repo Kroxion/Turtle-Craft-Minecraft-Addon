@@ -13,6 +13,11 @@ A Minecraft Bedrock Addon for Crankturtle's Turtle Craft Server.
 
 ## Posible Upcoming Features
 
+- Tax in Auction House
+- Turtle Sword Hilt Model Revamp
+- Auction House Item Texture Revamp
+- Battle Pass
+- Turtle Bucks Compatibility in Auction House
 - Please suggest features using our [Google Form](https://forms.gle/SaydhHUnSYibqnmZ9)
 ## Screenshots
 
