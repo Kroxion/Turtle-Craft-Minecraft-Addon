@@ -14,15 +14,23 @@ A Minecraft Bedrock Addon for Crankturtle's Turtle Craft Server.
 - Daily Rewards Fix (Added in V1.4)
 - /tcsettings Menu (Added in V1.4)
 - /ahlog Menu (Added in V1.4)
+- Weighted Daily Rewards Chances & Pools (Added in V1.5)
+- Container Viewer in Auction House (Added in V1.5)
+- Tax in Auction House (Added in V2.0)
+- Battle Pass V1 (Added in V2.0)
+- Daily Rewards Log (Added in V2.0)
+- Command Items (Added in V2.0)
+- Auction House Listing Moderation (Added in V2.0)
+- Auction House Expiries & Bin (Added in V2.0)
+- Daily Streak Set Command (Added in V2.0)
 
 ## Posible Upcoming Features
 
-- Tax in Auction House
 - Turtle Sword Hilt Model Revamp
 - Auction House Item Texture Revamp
-- Battle Pass
 - Turtle Bucks Compatibility in Auction House
-- Add Power able playlist jukebox or continuous jukebox
+- Server Hub Item
+- Log Clear Option in General/TCSettings
 - Please suggest features using our [Google Form](https://forms.gle/SaydhHUnSYibqnmZ9)
 
 ## Usage Commands
@@ -38,6 +46,24 @@ A Minecraft Bedrock Addon for Crankturtle's Turtle Craft Server.
 "/daily_clear day" Clears all custom items for Day 1-7. Operator Permissions Required!
 
 "/daily_mode" Changes the mode of randomisation of that day's rewards pool.
+
+"/daily_streak_reset" Resets the selected player's Streak and Wait time for next redemption.
+
+"/daily_streak_set" Sets the selected player's streak for the selected day.
+
+### Auction House
+
+"/ah" or "/auctionhouse" Opens the Auction House gui.
+
+"/ahlog" Opens the Auction House's log gui for all actions on the Auction House over the last 7 Days.
+
+### Battle Pass
+
+"/bp" or "/battlepass" Opens the Battle Pass menu for people to view the current quests and redeem their current tier's reward.
+
+"/bp_add" Adds the current item held in hand to the specified battle pass tier.
+
+"/bp_currency" Sets the amount of currency given for that tier's reward.
 
 ## Screenshots
 
