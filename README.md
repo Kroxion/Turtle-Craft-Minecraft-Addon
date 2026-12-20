@@ -3,6 +3,11 @@
 
 A Minecraft Bedrock Addon for Crankturtle's Turtle Craft Server.
 
+
+## Important Notices!
+
+ As of Update 7 - Version 2.0 We have discovered quite a few bugs... Please report them to Kroxion via the discord direct contact link at the bottom of this Readme and give him as much information as possible and give suggestions for new features or changes that should be made.
+ 
 ## Current Features
 
 - 9 Custom Licensed Music discs under Non-Commercial
