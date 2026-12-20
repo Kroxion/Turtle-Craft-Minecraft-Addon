@@ -11,6 +11,9 @@ A Minecraft Bedrock Addon for Crankturtle's Turtle Craft Server.
 - Turtle Sword (Added in V1.1)
 - Auction House (Added in V1.2)
 - Daily Rewards (Added in V1.3)
+- Daily Rewards Fix (Added in V1.4)
+- /tcsettings Menu (Added in V1.4)
+- /ahlog Menu (Added in V1.4)
 
 ## Posible Upcoming Features
 
@@ -19,11 +22,7 @@ A Minecraft Bedrock Addon for Crankturtle's Turtle Craft Server.
 - Auction House Item Texture Revamp
 - Battle Pass
 - Turtle Bucks Compatibility in Auction House
-- Randomiser Functionality for Daily Rewards
-- Add Noteblock Playlist Feature
-- Fix §k issues
-- Remove /kroxion:daily welcome message and change to /daily
-- View inside of bundles or shulkers in ah
+- Add Power able playlist jukebox or continuous jukebox
 - Please suggest features using our [Google Form](https://forms.gle/SaydhHUnSYibqnmZ9)
 
 ## Usage Commands
@@ -37,6 +36,8 @@ A Minecraft Bedrock Addon for Crankturtle's Turtle Craft Server.
 "/daily_currency day cc tickets" Configures how many "cc" and "ticket" are awarded on Day 1-7 (use 0 for one currency, items only) Operator Permissions Required!
 
 "/daily_clear day" Clears all custom items for Day 1-7. Operator Permissions Required!
+
+"/daily_mode" Changes the mode of randomisation of that day's rewards pool.
 
 ## Screenshots
 
