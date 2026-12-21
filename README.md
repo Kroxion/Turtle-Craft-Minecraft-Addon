@@ -9,6 +9,7 @@ A Minecraft Bedrock Addon for Crankturtle's Turtle Craft Server.
  As of Update 7 - Version 2.0 We have discovered quite a few bugs... Please report them to Kroxion via the discord direct contact link at the bottom of this Readme and give him as much information as possible and give suggestions for new features or changes that should be made.
 
 - Update 7 has a Battle Pass bug giving premium to players as freemium with the command used by command items for the battle pass ticket.
+- Update 9 has a Battle Pass bug with the open command "/bp" & "/battlepass" and  the toggle for hiding the command and access from members dosn't work. This will be finished in the next bugfix maybe V2.2.1 / V2.3
  
 ## Current Features
 
@@ -35,14 +36,16 @@ A Minecraft Bedrock Addon for Crankturtle's Turtle Craft Server.
 - Mail System & Admin News (Added in V2.2)
 - Log Clear & Longer Logs (Added in V2.2)
 - Random Daily Reward Animation w/settings (Added in V2.2)
+- Battle Pass Command Bugfix (Added in V2.3)
+- Admin Auctions (Added in V2.3)
+- Admin Auction Editor (Added in V2.3)
+- Turtle Buck in Auction House (Added in V2.3)
 
 ## Posible Upcoming Features
 
 - Turtle Sword Hilt Model Revamp
 - Auction House Item Texture Revamp
-- Turtle Bucks Compatibility in Auction House
 - Server Hub Item
-- Admin Auction Editor
 - Revamped Daily Menu
 - Please suggest features using our [Google Form](https://forms.gle/SaydhHUnSYibqnmZ9)
 
