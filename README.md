@@ -7,6 +7,8 @@ A Minecraft Bedrock Addon for Crankturtle's Turtle Craft Server.
 ## Important Notices!
 
  As of Update 7 - Version 2.0 We have discovered quite a few bugs... Please report them to Kroxion via the discord direct contact link at the bottom of this Readme and give him as much information as possible and give suggestions for new features or changes that should be made.
+
+- Update 7 has a Battle Pass bug giving premium to players as freemium with the command used by command items for the battle pass ticket.
  
 ## Current Features
 
@@ -28,6 +30,8 @@ A Minecraft Bedrock Addon for Crankturtle's Turtle Craft Server.
 - Auction House Listing Moderation (Added in V2.0)
 - Auction House Expiries & Bin (Added in V2.0)
 - Daily Streak Set Command (Added in V2.0)
+- Freemium Battle Pass Bug Fix (Added in V2.1)
+- Fixed & Added some icons for GUi Menus (Added in V2.1)
 
 ## Posible Upcoming Features
 
