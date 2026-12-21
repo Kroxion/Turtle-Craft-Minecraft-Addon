@@ -48,6 +48,7 @@ A Minecraft Bedrock Addon for Crankturtle's Turtle Craft Server.
 - Auction House Item Texture Revamp
 - Server Hub Item
 - Revamped Daily Menu
+- Separate Ticket and Turtle Bucks Minimum Listings Price
 - Please suggest features using our [Google Form](https://forms.gle/SaydhHUnSYibqnmZ9)
 
 ## Usage Commands
