@@ -32,6 +32,9 @@ A Minecraft Bedrock Addon for Crankturtle's Turtle Craft Server.
 - Daily Streak Set Command (Added in V2.0)
 - Freemium Battle Pass Bug Fix (Added in V2.1)
 - Fixed & Added some icons for GUi Menus (Added in V2.1)
+- Mail System & Admin News (Added in V2.2)
+- Log Clear & Longer Logs (Added in V2.2)
+- Random Daily Reward Animation w/settings (Added in V2.2)
 
 ## Posible Upcoming Features
 
@@ -39,7 +42,8 @@ A Minecraft Bedrock Addon for Crankturtle's Turtle Craft Server.
 - Auction House Item Texture Revamp
 - Turtle Bucks Compatibility in Auction House
 - Server Hub Item
-- Log Clear Option in General/TCSettings
+- Admin Auction Editor
+- Revamped Daily Menu
 - Please suggest features using our [Google Form](https://forms.gle/SaydhHUnSYibqnmZ9)
 
 ## Usage Commands
