@@ -49,6 +49,7 @@ A Minecraft Bedrock Addon for Crankturtle's Turtle Craft Server.
 - Server Hub Item
 - Revamped Daily Menu
 - Separate Ticket and Turtle Bucks Minimum Listings Price
+- Bank Accounts & Credit Scores
 - Please suggest features using our [Google Form](https://forms.gle/SaydhHUnSYibqnmZ9)
 
 ## Usage Commands
