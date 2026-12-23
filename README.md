@@ -41,6 +41,7 @@ A Minecraft Bedrock Addon for Crankturtle's Turtle Craft Server.
 - Admin Auction Editor (Added in V2.3)
 - Turtle Buck in Auction House (Added in V2.3)
 - Bidding Wars in Auction House (Added in V2.3)
+- General Bug Fixes and Updates (Added in V2.4)
 
 ## Posible Upcoming Features
 
@@ -48,8 +49,6 @@ A Minecraft Bedrock Addon for Crankturtle's Turtle Craft Server.
 - Auction House Item Texture Revamp
 - Server Hub Item
 - Revamped Daily Menu
-- Separate Ticket and Turtle Bucks Minimum Listings Price
-- Bank Accounts & Credit Scores
 - Please suggest features using our [Google Form](https://forms.gle/SaydhHUnSYibqnmZ9)
 
 ## Usage Commands
