@@ -1,18 +1,47 @@
-
 # Turtle Craft Addon
 
 A Minecraft Bedrock Addon for Crankturtle's Turtle Craft Server.
 
 ## Project Roadmap
 
-# Project Roadmap
-
-| Milestone | Owner | Timeline | Status | Notes |
-|---|---|---|---|---|
-| Project setup | Alice | Jan 2026 | ✅ Complete | Repository and CI configured |
-| MVP design | Bob | Feb 2026 | 🔄 In progress | Finalize wireframes |
-| Alpha release | Charlie | Mar 2026 | ⏳ Planned | Internal testing |
-| Public launch | Team | Apr 2026 | ⏳ Planned | Marketing and documentation |
+<div align="center">
+  <table align="center" width="90%">
+    <colgroup>
+      <col width="33%">
+      <col width="34%">
+      <col width="33%">
+    </colgroup>
+    <thead>
+      <tr>
+        <th>Milestone</th>
+        <th>Timeline</th>
+        <th>Status</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>V2.4</td>
+        <td>---</td>
+        <td>✅ Complete</td>
+      </tr>
+      <tr>
+        <td>V2.5</td>
+        <td>---</td>
+        <td>🔄 In progress</td>
+      </tr>
+      <tr>
+        <td>V3.0</td>
+        <td>---</td>
+        <td>⏳ Planned</td>
+      </tr>
+      <tr>
+        <td>V3.1</td>
+        <td>---</td>
+        <td>⏳ Planned</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
 
 ## Important Notices!
 
