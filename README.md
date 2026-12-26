@@ -3,6 +3,16 @@
 
 A Minecraft Bedrock Addon for Crankturtle's Turtle Craft Server.
 
+## Project Roadmap
+
+# Project Roadmap
+
+| Milestone | Owner | Timeline | Status | Notes |
+|---|---|---|---|---|
+| Project setup | Alice | Jan 2026 | ✅ Complete | Repository and CI configured |
+| MVP design | Bob | Feb 2026 | 🔄 In progress | Finalize wireframes |
+| Alpha release | Charlie | Mar 2026 | ⏳ Planned | Internal testing |
+| Public launch | Team | Apr 2026 | ⏳ Planned | Marketing and documentation |
 
 ## Important Notices!
 
