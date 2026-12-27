@@ -8,39 +8,47 @@ A Minecraft Bedrock Addon for Crankturtle's Turtle Craft Server.
   <table align="center" width="90%">
     <colgroup>
       <col width="33%">
+      <col width="35%">
       <col width="34%">
-      <col width="33%">
       <col width="33%">
     </colgroup>
     <thead>
       <tr>
-        <th>Milestone</th>
-        <th>Timeline</th>
+        <th>Version</th>
+        <th>Date</th>
         <th>Status</th>
-        <th>Notes</th>
+        <th>Patch Notes</th>
       </tr>
     </thead>
     <tbody>
       <tr>
         <td>V2.4</td>
-        <td>---</td>
+        <td>26th December 2026</td>
         <td>✅ Complete</td>
-        <td>Added </td>
+        <td>General Bug-Fixes and improvements to features</td>
       </tr>
       <tr>
         <td>V2.5</td>
-        <td>---</td>
+        <td>27th December 2026</td>
         <td>🔄 In progress</td>
+        <td>Added Baseline APi features for New Years Celebration, Revamped Commands</td>
       </tr>
       <tr>
         <td>V3.0</td>
-        <td>---</td>
+        <td>28th December 2026</td>
         <td>⏳ Planned</td>
+        <td>Added New Years Celebration Countdown and Holiday features to Daily Rewards</td>
       </tr>
       <tr>
+        <td>V3.0.1</td>
+        <td>28th December 2026</td>
+        <td>❓ Possible Bug Fix</td>
+        <td>Unknown</td>
+      <tr>
         <td>V3.1</td>
-        <td>---</td>
+        <td>2nd January 2027</td>
         <td>⏳ Planned</td>
+        <td>Unknown</td>
       </tr>
     </tbody>
   </table>
