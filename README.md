@@ -10,12 +10,14 @@ A Minecraft Bedrock Addon for Crankturtle's Turtle Craft Server.
       <col width="33%">
       <col width="34%">
       <col width="33%">
+      <col width="33%">
     </colgroup>
     <thead>
       <tr>
         <th>Milestone</th>
         <th>Timeline</th>
         <th>Status</th>
+        <th>Notes</th>
       </tr>
     </thead>
     <tbody>
@@ -23,6 +25,7 @@ A Minecraft Bedrock Addon for Crankturtle's Turtle Craft Server.
         <td>V2.4</td>
         <td>---</td>
         <td>✅ Complete</td>
+        <td>Added </td>
       </tr>
       <tr>
         <td>V2.5</td>
