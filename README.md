@@ -22,21 +22,9 @@ A Minecraft Bedrock Addon for Crankturtle's Turtle Craft Server.
     </thead>
     <tbody>
       <tr>
-        <td>V2.4</td>
-        <td>26th December 2026</td>
-        <td>✅ Complete</td>
-        <td>General Bug-Fixes and improvements to features</td>
-      </tr>
-      <tr>
-        <td>V2.5</td>
-        <td>27th December 2026</td>
-        <td>🔄 In progress</td>
-        <td>Added Baseline APi features for New Years Celebration, Revamped Commands</td>
-      </tr>
-      <tr>
         <td>V3.0</td>
         <td>28th December 2026</td>
-        <td>⏳ Planned</td>
+        <td>✅ Complete</td>
         <td>Added New Years Celebration Countdown and Holiday features to Daily Rewards</td>
       </tr>
       <tr>
@@ -44,9 +32,21 @@ A Minecraft Bedrock Addon for Crankturtle's Turtle Craft Server.
         <td>28th December 2026</td>
         <td>❓ Possible Bug Fix</td>
         <td>Unknown</td>
+      </tr>
       <tr>
         <td>V3.1</td>
         <td>2nd January 2027</td>
+        <td>🔄 In progress</td>
+        <td>Unknown</td>
+      </tr>
+      <tr>
+        <td>V3.2</td>
+        <td>3rd January 2027</td>
+        <td>⏳ Planned</td>
+        <td>Unknown</td>
+      <tr>
+        <td>V3.3</td>
+        <td>9th January 2027</td>
         <td>⏳ Planned</td>
         <td>Unknown</td>
       </tr>
