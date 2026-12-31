@@ -30,8 +30,8 @@ A Minecraft Bedrock Addon for Crankturtle's Turtle Craft Server.
       <tr>
         <td>V3.1</td>
         <td>28th December 2026</td>
-        <td>🔄 In progress</td>
-        <td>Unknown</td>
+        <td>✅ Complete</td>
+        <td>Added APi Feature's for discord link</td>
       </tr>
       <tr>
         <td>V3.2</td>
